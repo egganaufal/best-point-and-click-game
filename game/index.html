@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Light — a point-and-click tale of Mara's Rock</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #070a18; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 1280 / 720;
+    background: #0b1030; cursor: default; user-select: none;
+    -webkit-user-select: none; touch-action: manipulation;
+  }
+  #fallback {
+    display: none; color: #f3e6c8; font: 16px/1.5 Georgia, serif;
+    text-align: center; padding: 24px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="The Last Light, a point-and-click adventure game"></canvas>
+  <div id="fallback">This game needs JavaScript. Please enable it and reload.</div>
+</div>
+<script>document.getElementById('fallback').style.display = 'none';</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
